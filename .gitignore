@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing / lint caches
+.pytest_cache/
+.ruff_cache/
+coverage.xml
+htmlcov/
+
+# Search index binary is reproducible via `make index` -- not committed.
+# eval_results.json IS committed so the README shows real, current numbers.
+models/*.joblib
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+
+.env

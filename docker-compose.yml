@@ -1,0 +1,14 @@
+services:
+  kb-search-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: kb-search-rag:latest
+    container_name: kb_search_rag_api
+    ports:
+      - "8001:8001"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8001/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

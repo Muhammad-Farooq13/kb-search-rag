@@ -1,0 +1,6 @@
+{
+  "doc_id": "it-003",
+  "title": "Resetting Your Corporate Password",
+  "category": "IT",
+  "body": "Passwords can be reset at any time via the self-service portal at the internal identity management URL, without needing to contact IT. You will need access to your registered secondary email or authenticator app to complete verification.\n\nCorporate password policy requires a minimum of 14 characters, at least one number, and rotation every 180 days. Passwords cannot repeat any of your last 10 passwords.\n\nIf you're locked out after failed attempts and cannot access your recovery method, contact the IT Helpdesk directly -- self-service reset is disabled after 5 failed login attempts as a security measure, and only a helpdesk agent can lift that lock after identity verification."
+}

@@ -1,0 +1,6 @@
+{
+  "doc_id": "eng-001",
+  "title": "Code Review and Merge Requirements",
+  "category": "Engineering",
+  "body": "All changes to production code require at least one approving review from a team member other than the author before merging, and changes touching payments or authentication code require two approvals, including one from a senior engineer on that specific team.\n\nCI must pass fully (lint, unit tests, integration tests) before a merge is permitted; there is no override for a failing required check, even with manager approval, since the check gate is enforced at the repository settings level, not by convention.\n\nLarge changes (over roughly 400 lines) should be split into smaller reviewable commits where practical -- reviewers are encouraged to request this split rather than attempt a full review of a very large diff in one pass."
+}

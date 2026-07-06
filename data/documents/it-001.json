@@ -1,0 +1,6 @@
+{
+  "doc_id": "it-001",
+  "title": "Connecting to the Corporate VPN",
+  "category": "IT",
+  "body": "All remote access to internal systems requires connecting through the corporate VPN client before opening any internal tool. Download the VPN client from the internal software portal under the Network Tools section.\n\nTo connect: open the client, enter your corporate username and password, and select the region closest to your physical location for the lowest latency. First-time connections require an approval step from IT Security, which typically completes within one business day.\n\nIf the VPN client fails to connect with a timeout error, the most common cause is a local firewall blocking UDP port 1194. Temporarily disabling third-party firewall software resolves this in most cases. If the issue persists after that, open a ticket with the IT Helpdesk and include the client's error log, found under Settings > Diagnostics > Export Log."
+}

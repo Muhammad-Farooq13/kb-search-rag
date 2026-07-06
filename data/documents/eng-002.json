@@ -1,0 +1,6 @@
+{
+  "doc_id": "eng-002",
+  "title": "On-Call Rotation and Incident Response Expectations",
+  "category": "Engineering",
+  "body": "Each engineering team maintains its own on-call rotation, typically one week long, with a primary and secondary on-call engineer at all times. Acknowledgment of a page is expected within 5 minutes during business hours and 15 minutes overnight.\n\nAny incident causing customer-visible impact for more than 15 minutes requires a written incident report within 48 hours, following the blameless postmortem template in the engineering handbook -- the goal is identifying systemic fixes, not attributing individual fault.\n\nOn-call compensation includes a flat weekly stipend plus overtime pay for any incident response work performed outside normal working hours, submitted through the standard timesheet process."
+}

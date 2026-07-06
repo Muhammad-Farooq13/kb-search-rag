@@ -1,0 +1,29 @@
+{
+  "_note": "Ground-truth doc_id per query was authored by hand alongside the documents themselves, since this is a self-built corpus rather than a public IR benchmark like MS MARCO or BEIR. Queries deliberately avoid exact title wording in several cases to test the LSA layer's ability to handle vocabulary mismatch.",
+  "queries": [
+    {"query": "how do I connect to the VPN remotely", "relevant_doc_ids": ["it-001"]},
+    {"query": "my vpn client keeps timing out", "relevant_doc_ids": ["it-001"]},
+    {"query": "installing new software on my work laptop", "relevant_doc_ids": ["it-002"]},
+    {"query": "can I disable the security agent to troubleshoot", "relevant_doc_ids": ["it-002"]},
+    {"query": "I forgot my corporate login password", "relevant_doc_ids": ["it-003"]},
+    {"query": "password reset locked out after failed attempts", "relevant_doc_ids": ["it-003"]},
+    {"query": "how many weeks of paid leave for a new baby", "relevant_doc_ids": ["hr-001"]},
+    {"query": "does parental leave affect health insurance", "relevant_doc_ids": ["hr-001"]},
+    {"query": "submitting a receipt for a business trip meal", "relevant_doc_ids": ["hr-002"]},
+    {"query": "expense over 500 dollars approval", "relevant_doc_ids": ["hr-002"]},
+    {"query": "when do performance reviews happen", "relevant_doc_ids": ["hr-003"]},
+    {"query": "new hire exempt from review cycle", "relevant_doc_ids": ["hr-003"]},
+    {"query": "I clicked a suspicious phishing link what do I do", "relevant_doc_ids": ["sec-001"]},
+    {"query": "reporting a lost company device", "relevant_doc_ids": ["sec-001"]},
+    {"query": "setting up two factor authentication app", "relevant_doc_ids": ["sec-002"]},
+    {"query": "lost my phone need to re-enroll mfa", "relevant_doc_ids": ["sec-002"]},
+    {"query": "how many approvals needed to merge to production", "relevant_doc_ids": ["eng-001"]},
+    {"query": "splitting a large pull request for review", "relevant_doc_ids": ["eng-001"]},
+    {"query": "on call incident acknowledgment time expectation", "relevant_doc_ids": ["eng-002"]},
+    {"query": "writing a postmortem after an outage", "relevant_doc_ids": ["eng-002"]},
+    {"query": "getting read access to the production database", "relevant_doc_ids": ["eng-003"]},
+    {"query": "exporting customer data from prod for a report", "relevant_doc_ids": ["eng-003"]},
+    {"query": "how many days in office for hybrid employees", "relevant_doc_ids": ["hr-004"]},
+    {"query": "working from another country for a few weeks", "relevant_doc_ids": ["hr-004"]}
+  ]
+}

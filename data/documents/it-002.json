@@ -1,0 +1,6 @@
+{
+  "doc_id": "it-002",
+  "title": "Requesting Software Installation on a Company Laptop",
+  "category": "IT",
+  "body": "Company laptops are managed devices, so installing new software requires submitting a request through the IT Service Portal rather than installing directly. Standard, pre-approved tools (browsers, common IDEs, communication apps) are auto-approved and typically install within 30 minutes.\n\nRequests for tools that require elevated system permissions, or tools not on the pre-approved list, are routed to the IT Security review queue and can take 3-5 business days. Include a business justification in the request to speed up review.\n\nEmployees are not permitted to disable the endpoint security agent under any circumstances, even temporarily for troubleshooting -- contact IT Helpdesk instead, who can grant a scoped, logged exception if genuinely needed."
+}

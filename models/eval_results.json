@@ -1,0 +1,369 @@
+{
+  "k": 5,
+  "n_queries": 24,
+  "recall_at_5": 1.0,
+  "mrr": 0.941,
+  "ndcg_at_5": 0.9131,
+  "per_query": [
+    {
+      "query": "how do I connect to the VPN remotely",
+      "relevant_doc_ids": [
+        "it-001"
+      ],
+      "retrieved_doc_ids": [
+        "it-001",
+        "it-001",
+        "hr-004",
+        "sec-001",
+        "it-001"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "my vpn client keeps timing out",
+      "relevant_doc_ids": [
+        "it-001"
+      ],
+      "retrieved_doc_ids": [
+        "it-001",
+        "it-001",
+        "hr-002",
+        "it-001",
+        "it-003"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "installing new software on my work laptop",
+      "relevant_doc_ids": [
+        "it-002"
+      ],
+      "retrieved_doc_ids": [
+        "it-002",
+        "it-002",
+        "it-001",
+        "eng-002",
+        "hr-003"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "can I disable the security agent to troubleshoot",
+      "relevant_doc_ids": [
+        "it-002"
+      ],
+      "retrieved_doc_ids": [
+        "it-002",
+        "it-003",
+        "it-002",
+        "sec-001",
+        "it-003"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "I forgot my corporate login password",
+      "relevant_doc_ids": [
+        "it-003"
+      ],
+      "retrieved_doc_ids": [
+        "it-003",
+        "it-001",
+        "it-001",
+        "it-003",
+        "it-003"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "password reset locked out after failed attempts",
+      "relevant_doc_ids": [
+        "it-003"
+      ],
+      "retrieved_doc_ids": [
+        "it-003",
+        "it-003",
+        "sec-002",
+        "it-002",
+        "it-003"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "how many weeks of paid leave for a new baby",
+      "relevant_doc_ids": [
+        "hr-001"
+      ],
+      "retrieved_doc_ids": [
+        "hr-001",
+        "hr-001",
+        "hr-003",
+        "hr-001",
+        "hr-003"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "does parental leave affect health insurance",
+      "relevant_doc_ids": [
+        "hr-001"
+      ],
+      "retrieved_doc_ids": [
+        "hr-001",
+        "hr-001",
+        "hr-001",
+        "hr-002",
+        "sec-002"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "submitting a receipt for a business trip meal",
+      "relevant_doc_ids": [
+        "hr-002"
+      ],
+      "retrieved_doc_ids": [
+        "it-002",
+        "it-002",
+        "hr-002",
+        "hr-002",
+        "eng-002"
+      ],
+      "hit": true,
+      "reciprocal_rank": 0.3333
+    },
+    {
+      "query": "expense over 500 dollars approval",
+      "relevant_doc_ids": [
+        "hr-002"
+      ],
+      "retrieved_doc_ids": [
+        "hr-002",
+        "it-001",
+        "hr-002",
+        "hr-004",
+        "eng-003"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "when do performance reviews happen",
+      "relevant_doc_ids": [
+        "hr-003"
+      ],
+      "retrieved_doc_ids": [
+        "hr-003",
+        "hr-002",
+        "hr-003",
+        "sec-001",
+        "eng-003"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "new hire exempt from review cycle",
+      "relevant_doc_ids": [
+        "hr-003"
+      ],
+      "retrieved_doc_ids": [
+        "hr-003",
+        "hr-003",
+        "hr-003",
+        "it-002",
+        "eng-001"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "I clicked a suspicious phishing link what do I do",
+      "relevant_doc_ids": [
+        "sec-001"
+      ],
+      "retrieved_doc_ids": [
+        "sec-001",
+        "sec-001",
+        "sec-001",
+        "eng-002",
+        "eng-001"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "reporting a lost company device",
+      "relevant_doc_ids": [
+        "sec-001"
+      ],
+      "retrieved_doc_ids": [
+        "sec-001",
+        "sec-001",
+        "sec-002",
+        "it-002",
+        "eng-002"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "setting up two factor authentication app",
+      "relevant_doc_ids": [
+        "sec-002"
+      ],
+      "retrieved_doc_ids": [
+        "sec-002",
+        "it-003",
+        "eng-001",
+        "hr-003",
+        "hr-002"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "lost my phone need to re-enroll mfa",
+      "relevant_doc_ids": [
+        "sec-002"
+      ],
+      "retrieved_doc_ids": [
+        "sec-002",
+        "it-003",
+        "sec-001",
+        "it-003",
+        "sec-001"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "how many approvals needed to merge to production",
+      "relevant_doc_ids": [
+        "eng-001"
+      ],
+      "retrieved_doc_ids": [
+        "eng-003",
+        "eng-003",
+        "sec-002",
+        "eng-001",
+        "sec-001"
+      ],
+      "hit": true,
+      "reciprocal_rank": 0.25
+    },
+    {
+      "query": "splitting a large pull request for review",
+      "relevant_doc_ids": [
+        "eng-001"
+      ],
+      "retrieved_doc_ids": [
+        "eng-001",
+        "it-002",
+        "hr-003",
+        "hr-001",
+        "eng-001"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "on call incident acknowledgment time expectation",
+      "relevant_doc_ids": [
+        "eng-002"
+      ],
+      "retrieved_doc_ids": [
+        "eng-002",
+        "eng-002",
+        "hr-004",
+        "sec-001",
+        "eng-002"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "writing a postmortem after an outage",
+      "relevant_doc_ids": [
+        "eng-002"
+      ],
+      "retrieved_doc_ids": [
+        "eng-002",
+        "it-003",
+        "hr-002",
+        "eng-002",
+        "it-001"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "getting read access to the production database",
+      "relevant_doc_ids": [
+        "eng-003"
+      ],
+      "retrieved_doc_ids": [
+        "eng-003",
+        "eng-003",
+        "sec-002",
+        "sec-002",
+        "eng-003"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "exporting customer data from prod for a report",
+      "relevant_doc_ids": [
+        "eng-003"
+      ],
+      "retrieved_doc_ids": [
+        "eng-003",
+        "sec-002",
+        "sec-002",
+        "eng-002",
+        "eng-003"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "how many days in office for hybrid employees",
+      "relevant_doc_ids": [
+        "hr-004"
+      ],
+      "retrieved_doc_ids": [
+        "hr-004",
+        "hr-004",
+        "hr-004",
+        "hr-001",
+        "hr-003"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "working from another country for a few weeks",
+      "relevant_doc_ids": [
+        "hr-004"
+      ],
+      "retrieved_doc_ids": [
+        "hr-004",
+        "hr-004",
+        "eng-002",
+        "hr-003",
+        "hr-001"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0
+    }
+  ]
+}

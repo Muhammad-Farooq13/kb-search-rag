@@ -1,0 +1,6 @@
+{
+  "doc_id": "sec-001",
+  "title": "Reporting a Suspected Security Incident",
+  "category": "Security",
+  "body": "Any suspected security incident -- phishing email, lost device, unauthorized account access, suspicious internal system behavior -- must be reported immediately to the Security Incident Response team via the internal hotline, available 24/7, rather than waiting for a routine ticket queue.\n\nDo not attempt to investigate a suspected compromise yourself, including clicking links in a suspicious email 'to see where it goes' or attempting to remove malware -- this can destroy forensic evidence needed for the investigation. Isolate the device from the network if possible and wait for the response team.\n\nAll employees are required to complete phishing-simulation training quarterly; repeatedly failing simulations triggers a mandatory one-on-one security coaching session, not a disciplinary action."
+}

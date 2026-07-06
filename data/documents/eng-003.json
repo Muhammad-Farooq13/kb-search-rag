@@ -1,0 +1,6 @@
+{
+  "doc_id": "eng-003",
+  "title": "Requesting Access to Production Databases",
+  "category": "Engineering",
+  "body": "Read-only production database access for debugging is requested through the internal access management tool and requires approval from your engineering manager plus the on-call database administrator. Access is granted for 24 hours by default and must be re-requested if still needed afterward.\n\nWrite access to production databases is granted only for a specific, time-boxed incident and requires a second engineer to be present during the session (a 'two-person rule'), logged automatically by the access tool.\n\nDirect access is never granted for routine data exports -- use the internal reporting/BI tool instead, which applies proper data masking for sensitive customer fields automatically."
+}

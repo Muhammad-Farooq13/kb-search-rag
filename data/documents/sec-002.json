@@ -1,0 +1,6 @@
+{
+  "doc_id": "sec-002",
+  "title": "Multi-Factor Authentication Setup Requirements",
+  "category": "Security",
+  "body": "Multi-factor authentication is mandatory for all accounts with access to internal systems, customer data, or production infrastructure. Approved authenticator apps include the two listed on the internal security portal; SMS-based verification is disabled company-wide due to SIM-swapping risk.\n\nLost or replaced phones require re-enrolling MFA through IT Security with identity verification -- there is no self-service bypass for MFA re-enrollment, by design.\n\nHardware security keys are available on request for employees with access to production systems or customer financial data, and are mandatory for anyone on the payments engineering team specifically."
+}
